@@ -13,6 +13,26 @@
 
 ---
 
+## 🛠️ Build progress
+
+<p align="center">
+  <img src="docs/images/vital_robot_build.jpg" height="420" alt="Smart IoT Vital Sign Robot build" />
+  &nbsp;&nbsp;
+  <img src="docs/images/vital_robot_head_turn.gif" height="420" alt="Rotating head test" />
+</p>
+<p align="center"><i>The physical robot: curved body panels, rotating head with display window, chest-level sensor opening and differential drive base (left) · head rotation test (right)</i></p>
+
+| Stage | Status |
+|---|---|
+| Body shell: curved base, torso and head panels | ✅ Built |
+| Differential drive base (2 rubber wheels + caster) | ✅ Built |
+| Rotating head with display window | ✅ Built and tested |
+| Chest-level sensor opening | ✅ Built |
+| Arms + sensor mounts so every vital-sign sensor fits properly | 🔧 In progress |
+| Sensor calibration, IoT dashboard, navigation, voice | ⏳ Next |
+
+---
+
 ## ❗ Why
 Hospitals and elder-care homes need frequent vitals checks, but manual rounds are slow and labour-intensive, and they put staff in repeated close contact with patients. This robot targets three things:
 - **Workflow automation:** frees nurses from routine vitals rounds
